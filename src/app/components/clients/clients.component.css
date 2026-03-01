@@ -1,0 +1,14 @@
+.col-md-3 {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.col-md-3:hover {
+  background: #0d6efd;
+  color: white;
+  transform: translateY(-5px);
+}
