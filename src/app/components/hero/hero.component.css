@@ -2,3 +2,18 @@ section {
   padding-top: 120px;
   padding-bottom: 100px;
 }
+
+.email-link{
+  color: inherit;
+  text-decoration: none;
+}
+
+.email-link:hover{
+  color: inherit;
+  text-decoration: none;
+}
+
+.text-justify{
+  text-align: justify;
+  line-height: 1.7;
+}

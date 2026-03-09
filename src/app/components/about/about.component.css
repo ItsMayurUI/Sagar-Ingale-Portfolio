@@ -16,3 +16,9 @@ h2 {
   transform: scale(1.05);
   box-shadow: 0 15px 35px rgba(0,0,0,0.2);
 }
+
+ul li{
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
